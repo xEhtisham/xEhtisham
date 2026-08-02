@@ -54,6 +54,6 @@ I build AI-powered automation systems, intelligent agents, and modern web applic
 
 ## 📫 Connect
 
-- 🌐 Portfolio: https://x.ehtisham.vercel.app
+- 🌐 Portfolio: https://xehtisham.vercel.app
 - 💼 LinkedIn: https://linkedin.com/in/xehtisham
 - 📧 Email: ehtisham.dev0@gmail.com
