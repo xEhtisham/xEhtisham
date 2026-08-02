@@ -1,25 +1,59 @@
 # Hi, I'm Ehtisham 👋
 
-🎓 Software Engineering Undergraduate  
-🤖 Building AI-powered automation systems along with Websites and Apps  
-🎮 Also exploring game development & interactive software  
+🎓 Software Engineering Undergraduate
 
-I focus on creating **practical software** that reduces manual work, improves workflows,
-or can be commercialized after development.
+🤖 AI Automation Engineer | AI Agent Developer | Full-Stack Developer
 
-## 🔧 Technical Skills
-- Automation: APIs, Webhooks, Workflow Automation
-- Tools: Git, GitHub, Node.js, n8n / automation tools
-- Interests: AI-assisted systems, product engineering
+I build AI-powered automation systems, intelligent agents, and modern web applications that solve real business problems. My focus is on creating scalable solutions using LLMs, workflow automation, APIs, and full-stack development.
 
-## 🚀 Current Work
-- AI automation for repetitive digital workflows
-- Final Year Project with commercialization focus
-- Lightweight AI integration (AI as a tool, not the product)
+---
 
-## 📌 Philosophy
-I use AI **where it adds value**, not where it adds complexity.
+## 🚀 What I Build
 
-## 📫 Contact
-- Email: ehtisham.dev0@email.com
-- LinkedIn: https://linkedin.com/in/xehtisham/
+- 🤖 AI Agents & LLM-powered Applications
+- ⚙️ Workflow Automation (n8n)
+- 🌐 Full-Stack Web Applications
+- 🔗 REST API Integrations
+- 📊 Business Process Automation
+
+---
+
+## 🛠 Tech Stack
+
+### AI & Automation
+- AI Agents
+- LLM Integration (OpenAI-Compatible APIs)
+- Prompt Engineering
+- n8n
+- Workflow Automation
+- Pinecone (Vector Database)
+
+### Frontend
+- React
+- Next.js
+- Tailwind CSS
+
+### Backend
+- Node.js
+- Firebase
+- REST APIs
+- Google Workspace APIs
+- Git & GitHub
+
+---
+
+## ⭐ Featured Projects
+
+- AI Resume Screening & Interview Automation
+- AI Inventory Management Agent
+- Bike Installment Management AI Agent
+- AI Email Automation
+- BrightSmile Dental Clinic Website
+
+---
+
+## 📫 Connect
+
+- 🌐 Portfolio: https://x.ehtisham.vercel.app
+- 💼 LinkedIn: https://linkedin.com/in/xehtisham
+- 📧 Email: ehtisham.dev0@gmail.com
