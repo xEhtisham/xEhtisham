@@ -1,86 +1,56 @@
-# Hi, I'm Ehtisham 👋
+# Ehtisham Ul Hassan
 
-🎓 Software Engineering Undergraduate
+**Software Engineering Undergraduate | AI Engineer in Progress**
 
-🤖 AI Automation Engineer | AI Agent Developer | Full-Stack Web Developer
+I build software systems that connect AI, APIs, and business processes to solve practical problems.
 
-I specialize in building AI-powered automation systems, intelligent agents, and modern web applications that solve real-world business problems. My focus is on developing scalable solutions using LLMs, workflow automation, REST APIs, and full-stack technologies.
-
----
-
-## 🚀 What I Build
-
-- 🤖 AI Agents & LLM-powered Applications
-- ⚙️ Workflow Automation with n8n
-- 🌐 Full-Stack Web Applications
-- 📱 Android Applications
-- 🔗 REST API & Google Workspace Integrations
-- 📊 Business Process Automation
+My current focus is on **Python, backend engineering, AI integrations, and intelligent automation**. I'm particularly interested in building reliable AI-powered applications, developing agentic workflows, and designing backend systems that can scale beyond prototypes.
 
 ---
 
-## 🛠️ Tech Stack
+### Areas of Focus
 
-### AI & Automation
-- AI Agents
-- LLM Integration (OpenAI-Compatible APIs)
-- Prompt Engineering
-- Workflow Automation
-- n8n
-- Pinecone (Vector Database)
+- **AI Engineering:** LLM integrations, AI agents, RAG, and multi-agent architectures.
+- **Backend Development:** Python, FastAPI, REST APIs, and database-driven applications.
+- **Intelligent Automation:** Workflow orchestration, API integrations, and business process automation.
+- **Software Engineering:** System design, problem-solving, and building maintainable applications.
 
-### Frontend
-- React
-- Next.js
-- Tailwind CSS
-- HTML5
-- CSS3
-- JavaScript
+### Technical Stack
 
-### Backend
-- Node.js
-- Firebase
-- REST APIs
-- Google Sheets API
-- Gmail API
-- Google Calendar API
+| Category | Technologies |
+|---|---|
+| Languages | Python, C++, Kotlin, JavaScript |
+| Backend | FastAPI, REST APIs, Node.js |
+| AI & Automation | LLM APIs, AI Agents, n8n, Pinecone |
+| Databases & Integrations | Firebase, Google Sheets API, Google Workspace APIs |
+| Frontend | React, Next.js, Tailwind CSS |
+| Mobile | Kotlin, Jetpack Compose |
+| Tools | Git, GitHub, Figma, Vercel |
 
-### Mobile
-- Kotlin
-- Jetpack Compose
+### Selected Projects
 
-### Tools
-- Git
-- GitHub
-- Vercel
-- Figma
+A selection of projects exploring AI, automation, and software development.
 
----
+- **Bike Installment Management Agent** — An AI-powered system for managing installment records and customer queries through Google Sheets.
+- **AI Inventory Management Agent** — An intelligent approach to inventory operations and business data management.
+- **AI Resume Screening & Interview Automation** — Exploring AI-assisted recruitment and candidate evaluation.
+- **BrightSmile Dental Clinic** — A modern website for a dental clinic.
+- **Unit Converter & Calculator** — An Android application built with Kotlin and Jetpack Compose.
 
-## ⭐ Featured Projects
+### Currently Exploring
 
-- 🤖 AI Resume Screening & Interview Automation
-- 📦 AI Inventory Management Agent
-- 💳 Bike Installment Management AI Agent
-- 📧 AI Email Automation
-- 🦷 BrightSmile Dental Clinic Website
-- 🌐 Personal Portfolio Website
+- Advanced AI agent architectures
+- Retrieval-Augmented Generation (RAG)
+- Multi-agent systems
+- FastAPI and scalable backend architecture
+- Reliable AI application development
 
 ---
 
-## 🌱 Currently Learning
+### Let's Connect
 
-- Advanced AI Agent Architectures
-- Multi-Agent Systems
-- RAG Applications
-- Scalable Backend Systems
+[Portfolio](https://xehtisham.vercel.app) · [LinkedIn](https://linkedin.com/in/xehtisham) · [Email](mailto:ehtisham.dev0@gmail.com)
 
 ---
 
-## 📫 Connect With Me
-
-🌐 Portfolio: https://xehtisham.vercel.app
-
-💼 LinkedIn: https://linkedin.com/in/xehtisham
-
-📧 Email: ehtisham.dev0@gmail.com
+<sub>Building, learning, and experimenting with software that solves real problems.</sub>
