@@ -50,7 +50,7 @@ My work focuses on **AI agents, LLM integrations, workflow automation, and backe
 
 ### Connect With Me
 
-[Portfolio](https://xehtisham.vercel.app) · [LinkedIn](https://linkedin.com/in/xehtisham) · [Email](ehtisham.dev0@gmail.com)
+[Portfolio](https://xehtisham.vercel.app) · [LinkedIn](https://linkedin.com/in/xehtisham) · Email - ehtisham.dev0@gmail.com
 
 ---
 
